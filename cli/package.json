@@ -1,5 +1,5 @@
 {
-  "name": "@agentneeds/need",
+  "name": "@iflow-mcp/tuckerschreiber-need",
   "version": "0.1.14",
   "description": "Discover the right CLI tool for any task using plain English",
   "type": "module",
@@ -25,7 +25,7 @@
     "directory": "cli"
   },
   "bin": {
-    "need": "./dist/index.js"
+    "iflow-mcp_tuckerschreiber-need": "./dist/index.js"
   },
   "scripts": {
     "build": "NODE_OPTIONS='--max-old-space-size=4096' tsc",
